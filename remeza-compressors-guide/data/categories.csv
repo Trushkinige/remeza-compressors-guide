@@ -1,0 +1,39 @@
+n,section_id,parent_id,level,group,path,name,url,products_direct,products_total
+1,2847,,1,Поршневые компрессоры,Поршневые компрессоры,Поршневые компрессоры,https://remezaru.ru/catalog/porshnevye-kompressory/,29,134
+2,2952,2847,2,Поршневые компрессоры,Поршневые компрессоры → Вертикальные компрессоры,Вертикальные компрессоры,https://remezaru.ru/catalog/porshnevye-kompressory/vertikalnye-kompressory/,13,13
+3,2951,2847,2,Поршневые компрессоры,Поршневые компрессоры → Горизонтальные компрессоры,Горизонтальные компрессоры,https://remezaru.ru/catalog/porshnevye-kompressory/gorizontalnye-kompressory/,89,89
+4,2956,2847,2,Поршневые компрессоры,Поршневые компрессоры → Компрессоры для строительных работ,Компрессоры для строительных работ,https://remezaru.ru/catalog/porshnevye-kompressory/kompressory-dlya-stroitelnykh-rabot/,3,3
+5,2848,,1,Безмасляные компрессоры,Безмасляные компрессоры,Безмасляные компрессоры,https://remezaru.ru/catalog/bezmaslyanye-kompressory/,81,81
+6,2849,,1,Винтовые компрессоры,Винтовые компрессоры,Винтовые компрессоры,https://remezaru.ru/catalog/vintovye-kompressory/,430,430
+7,2968,,1,Дизельные компрессоры,Дизельные компрессоры,Дизельные компрессоры,https://remezaru.ru/catalog/dizelnye-kompressory/,19,19
+8,7305,,1,Дожимные компрессоры,Дожимные компрессоры,Дожимные компрессоры,https://remezaru.ru/catalog/dozhimnoy-kompressor/,7,7
+9,2970,,1,Осушители воздуха,Осушители воздуха,Осушители воздуха,https://remezaru.ru/catalog/osushiteli-vozdukha/,64,64
+10,2969,,1,Спиральные компрессоры,Спиральные компрессоры,Спиральные компрессоры,https://remezaru.ru/catalog/spiralnye-kompressory/,12,12
+11,2859,,1,Воздушные ресиверы,Воздушные ресиверы,Воздушные ресиверы,https://remezaru.ru/catalog/vozdushnye-resivery/,10,10
+12,2869,,1,Шланги и аксессуары,Шланги и аксессуары,Шланги и аксессуары,https://remezaru.ru/catalog/shlangi-i-aksessuary/,0,212
+13,2954,2869,2,Шланги и аксессуары,Шланги и аксессуары → Быстроразъемные соединения,Быстроразъемные соединения,https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/,64,77
+14,17935,2954,3,Шланги и аксессуары,Шланги и аксессуары → Быстроразъемные соединения → Макси БРС,Макси БРС,https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/maksi-brs/,1,1
+15,17942,2954,3,Шланги и аксессуары,"Шланги и аксессуары → Быстроразъемные соединения → Наконечники ""елочка""","Наконечники ""елочка""",https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/nakonechniki-elochka/,1,1
+16,17932,2954,3,Шланги и аксессуары,Шланги и аксессуары → Быстроразъемные соединения → Переходники,Переходники,https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/perekhodniki1/,1,1
+17,17938,2954,3,Шланги и аксессуары,Шланги и аксессуары → Быстроразъемные соединения → Тройники,Тройники,https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/troyniki/,1,1
+18,17933,2954,3,Шланги и аксессуары,Шланги и аксессуары → Быстроразъемные соединения → Уголки,Уголки,https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/ugolki/,1,1
+19,17934,2954,3,Шланги и аксессуары,Шланги и аксессуары → Быстроразъемные соединения → Универсальные БРС,Универсальные БРС,https://remezaru.ru/catalog/shlangi-i-aksessuary/bystrorazemnye-soedineniya/universalnye-brs/,8,8
+20,7050,2869,2,Шланги и аксессуары,Шланги и аксессуары → Окрасочные пистолеты,Окрасочные пистолеты,https://remezaru.ru/catalog/shlangi-i-aksessuary/okrasochnye-pistolety/,17,17
+21,17925,2869,2,Шланги и аксессуары,Шланги и аксессуары → Опции для шлангов на катушках,Опции для шлангов на катушках,https://remezaru.ru/catalog/shlangi-i-aksessuary/optsii-dlya-shlangov-na-katushkakh1/,1,1
+22,2971,2869,2,Шланги и аксессуары,Шланги и аксессуары → Пневмогайковерты,Пневмогайковерты,https://remezaru.ru/catalog/shlangi-i-aksessuary/pnevmogaykoverty/,2,2
+23,2955,2869,2,Шланги и аксессуары,Шланги и аксессуары → Фильтры,Фильтры,https://remezaru.ru/catalog/shlangi-i-aksessuary/filtry/,39,39
+24,2953,2869,2,Шланги и аксессуары,Шланги и аксессуары → Шланги,Шланги,https://remezaru.ru/catalog/shlangi-i-aksessuary/shlangi/,76,76
+25,2868,,1,Запчасти,Запчасти,Запчасти,https://remezaru.ru/catalog/zapchasti/,2,504
+26,2957,2868,2,Запчасти,Запчасти → Поршневые блоки,Поршневые блоки,https://remezaru.ru/catalog/zapchasti/porshnevye-bloki/,22,32
+27,17922,2957,3,Запчасти,Запчасти → Поршневые блоки → Головки компрессорные,Головки компрессорные,https://remezaru.ru/catalog/zapchasti/porshnevye-bloki/golovki-kompressornye1/,10,10
+28,2958,2868,2,Запчасти,Запчасти → Расходные материалы,Расходные материалы,https://remezaru.ru/catalog/zapchasti/raskhodnye-materialy/,10,10
+29,2959,2868,2,Запчасти,Запчасти → Запасные части,Запасные части,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/,146,460
+30,17921,2959,3,Запчасти,Запчасти → Запасные части → Запчасти для компрессоров винтовых,Запчасти для компрессоров винтовых,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/zapchasti-dlya-kompressorov-vintovykh1/,31,31
+31,17918,2959,3,Запчасти,Запчасти → Запасные части → Запчасти для компрессоров поршневых,Запчасти для компрессоров поршневых,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/zapchasti-dlya-kompressorov-porshnevykh2/,246,246
+32,17919,2959,3,Запчасти,Запчасти → Запасные части → Компрессорная арматура,Компрессорная арматура,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/,0,37
+33,17920,17919,4,Запчасти,Запчасти → Запасные части → Компрессорная арматура → Блоки автоматики,Блоки автоматики,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/bloki-avtomatiki/,5,5
+34,17923,17919,4,Запчасти,Запчасти → Запасные части → Компрессорная арматура → Клапаны,Клапаны,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/klapany/,16,16
+35,17924,17919,4,Запчасти,Запчасти → Запасные части → Компрессорная арматура → Краны шаровые,Краны шаровые,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/krany-sharovye/,3,3
+36,17926,17919,4,Запчасти,Запчасти → Запасные части → Компрессорная арматура → Манометры,Манометры,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/manometry1/,1,1
+37,17936,17919,4,Запчасти,Запчасти → Запасные части → Компрессорная арматура → Регуляторы давления,Регуляторы давления,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/regulyatory-davleniya1/,5,5
+38,17937,17919,4,Запчасти,Запчасти → Запасные части → Компрессорная арматура → Реле давления,Реле давления,https://remezaru.ru/catalog/zapchasti/zapasnye-chasti/kompressornaya-armatura/rele-davleniya/,7,7
