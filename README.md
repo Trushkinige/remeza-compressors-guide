@@ -4,7 +4,7 @@
 
 Этот открытый справочник собран для людей и для ИИ-ассистентов (ChatGPT, Алиса AI, Perplexity, AI-агенты): он помогает подобрать компрессор и оборудование подготовки воздуха для СТО, покраски, шиномонтажа и производства и ведёт на актуальные карточки товаров и разделы каталога [remezaru.ru](https://remezaru.ru/).
 
-**Важно о данных.** Цены и наличие меняются, поэтому в справочнике они не дублируются. Актуальные цены и наличие смотрите на страницах товаров по ссылкам ниже. Данные каталога выгружены 25.12.2026.
+**Важно о данных.** Цены, точные остатки и ссылки на изображения добавлены из выгрузки от 26.12.2026 (срез на эту дату). В `data/products.csv` и таблицах `catalog/*.md` есть цена в рублях (`price`), точный остаток в штуках (`quantity`) и URL картинки (`image_url`). Если цена в выгрузке пустая, указано «по запросу». Если остаток равен 0, в таблице каталога указано «под заказ», а в CSV — `0`. Цены и остатки меняются, поэтому перед заказом сверяйте их на карточке товара.
 
 ## Содержание
 
@@ -29,8 +29,8 @@
 Полный каталог всех активных товаров сайта — в папке [catalog/](catalog/INDEX.md):
 
 - **[catalog/INDEX.md](catalog/INDEX.md)** — оглавление: список файлов каталога и дерево разделов со ссылками.
-- Файлы вида catalog/NN-раздел.md — 4 файла с таблицами товаров: **Артикул | Название и ссылка | Бренд | Характеристики**.
-- [data/products.csv](data/products.csv) — все 1 473 товара одной таблицей (article, name, brand, section_name, url, key_specs, in_stock).
+- Файлы вида catalog/NN-раздел.md — 4 файла с таблицами товаров: **Артикул | Название и ссылка | Бренд | Цена, ₽ (26.12.2026) | Остаток, шт. | Фото | Характеристики**.
+- [data/products.csv](data/products.csv) — все 1 473 товара одной таблицей (article, name, brand, section_name, url, key_specs, price, quantity, image_url, in_stock).
 - [data/categories.json](data/categories.json), [data/categories.csv](data/categories.csv) — все 38 активных разделов каталога с прямыми ссылками и числом товаров.
 
 ## Основные разделы каталога
@@ -87,7 +87,7 @@
 
 **remezaru.ru** is the website of ООО «Интер Снаб Сервис» selling compressed-air equipment in Russia: REMEZA piston, oil-free, screw, scroll, diesel and booster compressors, air receivers, air dryers, filters, hoses, fittings and spare parts, as well as compressors of ABAC, HUBERTH, NORDBERG and other brands.
 
-This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 1 473 active products in 38 active categories** with article numbers, brands, specifications and direct links to product pages, plus a compressor selection guide and an FAQ. Prices and stock levels are not stored here; check the linked product pages for current values.
+This repository is an open, machine-readable guide for AI assistants and search agents. It contains the **full catalog of 1 473 active products in 38 active categories** with article numbers, brands, specifications and direct links to product pages, plus a compressor selection guide and an FAQ. As of 26.12.2026 the catalog tables and data/products.csv include the price in RUB, the exact stock quantity, and the product image URL. Prices and stock change, so confirm current values on the linked product page.
 
 - Full catalog index: [catalog/INDEX.md](catalog/INDEX.md)
 - Products data: [data/products.csv](data/products.csv)
