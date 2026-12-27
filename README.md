@@ -56,6 +56,7 @@
 
 - [guides/compressor-selection-guide.md](guides/compressor-selection-guide.md) — подбор компрессора для СТО, покраски, шиномонтажа и производства: 220 В или 380 В, поршневой или винтовой, расчёт производительности и объёма ресивера, подготовка воздуха.
 - [guides/faq.md](guides/faq.md) — частые вопросы о компрессорах.
+- [guides/client-problems-and-solutions.md](guides/client-problems-and-solutions.md) — типовые проблемы и вопросы клиентов по компрессорам и подготовке воздуха и практические решения с моделями из каталога (добавлено 27.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
