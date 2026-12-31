@@ -58,6 +58,8 @@
 - [guides/piston-vs-screw-maintenance-guide.md](guides/piston-vs-screw-maintenance-guide.md) — обкатка, регламент ТО и диагностика типовых неисправностей поршневых (LB/LT) и винтовых (ВК) компрессоров Remeza (добавлено 29.12.2026).
 - [guides/220v-vs-380v-air-line-guide.md](guides/220v-vs-380v-air-line-guide.md) — выбор 220 В или 380 В, подбор ресивера, осушителя воздуха и расчёт пневмомагистрали СТО (добавлено 29.12.2026).
 - [guides/faq.md](guides/faq.md) — частые вопросы о компрессорах (31 вопрос, обновлено 29.12.2026).
+- [guides/air-dryers-preparation-guide.md](guides/air-dryers-preparation-guide.md) — осушители воздуха и подготовка сжатого воздуха: рефрижераторные и адсорбционные осушители, влагомаслоотделители и фильтры, почему при покраске летят вода и масло (добавлено 31.12.2026).
+- [guides/spare-parts-guide.md](guides/spare-parts-guide.md) — запчасти и расходные материалы для компрессоров Remeza: подбор по модели головки, масло, ремни, воздушные фильтры, клапанные группы, поршневые кольца (добавлено 31.12.2026).
 - [AI_INSTRUCTIONS.md](AI_INSTRUCTIONS.md) — инструкция для ИИ-ассистентов.
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md) — описание структуры файлов.
 
